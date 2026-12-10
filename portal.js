@@ -39,12 +39,12 @@ function program(data){
     add(p,'p',[t.position,t.title,normalizeText(t.name),t.university?'('+normalizeText(t.university)+')':''].filter(Boolean).join(' '),'doc-person');
   }
   section('Encuadre / fundamentación',data.frame);
-  section('Objetivos',data.objectives.map((t,i)=>`${i+1}. ${normalizeText(t)}`).join('\n'));
+  section('Objetivo general',data.generalObjective);section('Objetivos específicos',data.objectives.map((t,i)=>`${i+1}. ${normalizeText(t)}`).join('\n'));
   section('Metodología',data.method);
   for(const [i,u] of data.units.entries()){
     add(p,'h2',`Unidad ${i+1} · ${normalizeText(u.name)}`);
     if(u.expectations?.length) section('Expectativas de logro',u.expectations.map(normalizeText).join('\n'));
-    section('Temas',u.topics.map((t,j)=>`${j+1}. ${normalizeText(t)}`).join('\n'));
+    section('Contenidos',u.topics.map((t,j)=>`${j+1}. ${normalizeText(t)}`).join('\n'));
     for(const [label,refs] of [['Bibliografía obligatoria',u.required],['Bibliografía complementaria',u.extra]]){
       if(refs?.length){add(p,'h3',label);refs.forEach(r=>add(p,'p',normalizeText(r),'doc-reference'));}
     }
@@ -115,7 +115,7 @@ function publicView(data){
   assessments.forEach(x=>host.append(card({...x,detail:''},'assessment')));
 
   const nav=add(host,'nav',null,'public-tabs'), panel=add(host,'section');
-  const tabs=['Planificación','Evaluaciones','Programa de estudios'];
+  const tabs=['Cronograma','Evaluaciones','Programa de estudios'];
   function draw(i){
     panel.replaceChildren();
     [...nav.children].forEach((b,j)=>b.setAttribute('aria-selected',String(i===j)));
