@@ -73,3 +73,6 @@ Campos precargados a partir del Régimen Normativo Plan 2017, pp. impresas 32–
 
 ### V5 demo estática
 Primera pantalla de consulta, botón Cargar planificación, equipo de ejemplo basado en precarga histórica v5.6 (sin correos), edición local por fila. No modifica Firebase. La versión Django no cambia en esta revisión.
+
+### V6 demo estática
+Año vigente editable; demás datos curriculares de consulta. Equipo de ejemplo actualizado según captura aportada, con correos visibles en el código de la demo: no publicar sin autorización institucional. Dos cargas complementarias opcionales guardadas localmente, independientes del equipo oficial. Django y Firebase no modificados.
