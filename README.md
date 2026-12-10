@@ -83,3 +83,6 @@ La tabla del equipo docente y su edición muestran nombre y apellido, título, c
 
 ## Demo V9
 Guardado explícito individual de adscriptos e invitados, edición posterior y persistencia local. Se conserva la clave de almacenamiento anterior.
+
+### Demo V10 — Programa y Planificación
+La versión estática (raíz y docs) reúne Programa y Cronograma en dos pestañas. Objetivos, unidades, temas y bibliografía son registros independientes. El cronograma referencia cada tema por ID; admite arrastre o flechas, fecha y docente. El borrador del programa se guarda en localStorage por año académico (demo de una sola cátedra). Las referencias APA 7 son asistidas y deben revisarse. Los criterios de evaluación se mantienen dentro de Programa y las fechas de evaluación dentro de Cronograma. No se modifica Django ni Firebase.
