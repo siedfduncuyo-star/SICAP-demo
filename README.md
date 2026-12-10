@@ -76,3 +76,7 @@ Primera pantalla de consulta, botón Cargar planificación, equipo de ejemplo ba
 
 ### V6 demo estática
 Año vigente editable; demás datos curriculares de consulta. Equipo de ejemplo actualizado según captura aportada, con correos visibles en el código de la demo: no publicar sin autorización institucional. Dos cargas complementarias opcionales guardadas localmente, independientes del equipo oficial. Django y Firebase no modificados.
+
+
+### Demo V8
+La tabla del equipo docente y su edición muestran nombre y apellido, título, cargo y email. Los invitados incluyen Universidad de pertenencia. Sin cambios en Relevamiento Docente ni en Django.
