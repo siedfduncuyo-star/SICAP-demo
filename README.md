@@ -80,3 +80,6 @@ Año vigente editable; demás datos curriculares de consulta. Equipo de ejemplo 
 
 ### Demo V8
 La tabla del equipo docente y su edición muestran nombre y apellido, título, cargo y email. Los invitados incluyen Universidad de pertenencia. Sin cambios en Relevamiento Docente ni en Django.
+
+## Demo V9
+Guardado explícito individual de adscriptos e invitados, edición posterior y persistencia local. Se conserva la clave de almacenamiento anterior.
